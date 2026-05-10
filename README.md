@@ -4,8 +4,12 @@ A deep learning based remote sensing image captioning framework built using CNN-
 
 ---
 **Paths to be provided for json and images**
+```
 json_path = <path to json files>
+```
+```
 images_base_path = <path to RSCID images>
+```
 ## Features
 
 * CNN-LSTM based caption generation
